@@ -17,6 +17,8 @@ software dependency. Covers `.qgd` GC-MS (full-scan profile and
 MRM/targeted) and `.lcd` LC-MS across IT-TOF (profile) and QTOF
 (centroid) acquisitions.
 
+If OpenSZRaw is useful to you, starring the repo helps other people find it.
+
 Documentation: [sigilweaver.app/openszraw/docs](https://sigilweaver.app/openszraw/docs)
 
 ## Known issues and gaps
