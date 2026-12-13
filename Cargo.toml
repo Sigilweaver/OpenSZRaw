@@ -18,7 +18,7 @@ categories = ["parser-implementations", "science"]
 openszraw = { path = "crates/openszraw" }
 openmassspec-core = "4.0.0"
 byteorder = "1.5.0"
-cfb = "0.16.0"
+cfb = "0.17.0"
 thiserror = "2"
 log = "0.4"
 pyo3 = { version = "0.30", features = ["extension-module", "abi3-py310"] }
