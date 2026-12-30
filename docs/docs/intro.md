@@ -50,8 +50,7 @@ so isotope peaks appear about 1100/m Da apart instead of 1.003 Da. IT-TOF
 m/z values are not validated. Do not use LC-MS QTOF or IT-TOF m/z values
 for identification or accurate-mass work. GC-MS `.qgd` m/z is consistent
 with unit-resolution data. See
-[Known issues and gaps](https://github.com/Sigilweaver/OpenSZRaw#known-issues-and-gaps)
-in the README.
+[Known issues and gaps](https://github.com/Sigilweaver/OpenSZRaw/blob/main/KNOWN_ISSUES.md).
 :::
 
 ## Status
